@@ -1,0 +1,100 @@
+/* styles.css */
+.App {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  background: #0f0f0f;
+  color: #e4e4e4;
+  height: 100vh;
+}
+
+/* Folders */
+.folder {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1c1c1c;
+  padding: 6px 10px;
+  margin: 3px 0;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.2s ease-in-out;
+}
+
+.folder:hover {
+  background: #292929;
+}
+
+.folder span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Files */
+.file {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 3px 0;
+  padding: 5px 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: default;
+}
+
+.file:hover {
+  background: #252525;
+}
+
+/* Buttons inside folders */
+.folder button {
+  margin-left: 6px;
+  padding: 3px 6px;
+  border: none;
+  border-radius: 4px;
+  background-color: #3b82f6;
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.folder button:hover {
+  background-color: #2563eb;
+}
+
+/* Input container */
+.input-container {
+  display: flex;
+  align-items: center;
+  margin: 5px 0;
+  padding-left: 5px;
+}
+
+.inputContainer__input {
+  margin-left: 5px;
+  padding: 4px 8px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #444;
+  outline: none;
+  background: #1e1e1e;
+  color: #e4e4e4;
+}
+
+.inputContainer__input:focus {
+  border-color: #3b82f6;
+}
+
+/* Smooth expand/collapse animation */
+.folder-children {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.3s ease;
+  padding-left: 20px;
+}
+
+.folder-children.open {
+  max-height: 1000px; /* big enough to fit child nodes */
+}
